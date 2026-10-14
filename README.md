@@ -1,13 +1,8 @@
-<h1 align="center">Hi 👋, I'm Olabisi</h1>
+# Hi 👋, I'm Olabisi
 
-<h3 align="center">
-Healthcare Data Analyst | AI Automation Enthusiast
-</h3>
+### Healthcare Data Analyst | AI Automation Enthusiast
 
-<p align="center">
-Transforming healthcare data into meaningful insights and exploring
-AI-powered automation to solve real-world problems.
-</p>
+Transforming healthcare data into meaningful insights and exploring AI-powered automation to solve real-world problems.
 
 ---
 
@@ -15,35 +10,34 @@ AI-powered automation to solve real-world problems.
 
 I'm a pharmacist transitioning into Healthcare Data Analytics and AI Automation.
 
-My healthcare background helps me approach data with a clinical perspective,
-with an interest in using analytics and automation to improve decision-making
-and streamline workflows.
+My healthcare background helps me approach data with a clinical perspective. I'm interested in using analytics to support better decision-making and automation to streamline repetitive workflows.
 
 - 💊 Background in Pharmacy
 - 📊 Interested in Healthcare Data Analytics
 - 🤖 Learning AI Automation and workflow design
 - 🔍 Exploring web scraping and API integration
-- 📈 Building practical projects to strengthen my technical skills
+- ⚙️ Building practical automation projects
 - 🌱 Continuously learning and developing my portfolio
 
 ---
 
 ## 🛠️ Technical Skills
 
-### Data Analytics
+### 📊 Data Analytics
 - Power BI
 - SQL
 - Excel
 - Python
 
-### AI Automation
+### 🤖 AI Automation
 - Zapier
-- Firecrawl
+- Firecrawl API
 - API Integration
 - Web Scraping
 - Workflow Automation
+- Google Forms, Google Sheets and Gmail integrations
 
-*Skills and tools reflect my learning and project experience at different stages.*
+*Tools reflect my current learning and project experience at different stages.*
 
 ---
 
@@ -51,17 +45,25 @@ and streamline workflows.
 
 ### 🧠 Brain Tumour Distribution Analysis
 
-A data analytics project exploring the distribution of brain tumours
-and presenting findings through data visualizations.
+A healthcare data analytics project exploring the distribution of brain tumours and presenting findings through data visualizations.
 
 **Tools:** Power BI
 
 🔗 [View Project](https://github.com/Mizagbaje/Brain-Tumour-Distribution-Analysis)
 
+### 🏥 HealthConnect — Healthcare Appointment Automation
+
+A no-code automation prototype that connects Google Forms, Google Sheets, Zapier and Gmail to manage appointment requests, notify staff, send patient confirmations and communicate appointment status updates.
+
+**Tools:** Google Forms, Google Sheets, Zapier, Gmail
+
+**Key Skills:** Workflow automation, conditional filtering, dynamic field mapping and workflow testing.
+
+🔗 [View Project](https://github.com/Mizagbaje/healthconnect-appointment-automation)
+
 ### 🤖 Website Scraping Automation with Zapier and Firecrawl
 
-A learning project exploring how to automate website scraping using
-Zapier and Firecrawl.
+A learning project exploring how to automate website scraping and connect web data extraction with workflow automation.
 
 **Tools:** Zapier, Firecrawl API
 
@@ -73,12 +75,16 @@ Zapier and Firecrawl.
 
 - Developing practical AI automation workflows
 - Exploring API integrations and web scraping
+- Building and documenting projects with Zapier and n8n
 - Strengthening SQL and Python skills
 - Building interactive Power BI dashboards
-- Connecting data analytics with automation to solve business problems
+- Connecting healthcare analytics with automation to solve practical problems
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm interested in connecting
+I'm interested in connecting with professionals, learners and organizations working in healthcare analytics, data-driven decision-making and AI automation.
+
+Feel free to explore my repositories and follow my learning journey.
+
